@@ -17,4 +17,5 @@
     public static bool NewStyle = false;
     public static int MaxPlayers = 30;
     public static string FaceID = "0";
+    public static bool CheckForUpdates = true;
 }

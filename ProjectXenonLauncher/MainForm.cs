@@ -18,9 +18,6 @@ using System.Runtime.InteropServices.ComTypes;
 using System.Threading.Tasks;
 using System.Media;
 
-// I deeply apologise for the comments I wrote when I was thirteen years of age.
-// - sharklebanan
-
 namespace ProjectXenonLauncher
 {
 	public partial class MainForm : Form
@@ -172,6 +169,8 @@ namespace ProjectXenonLauncher
 			InitializeComponent();
             comboBox1.Text = "English";
             comboBox2.Text = "Oct 2010";
+
+			// Why are these defined here? Fuck this stupid codebase
             this.textBoxUsername.TextChanged += new System.EventHandler(this.TextBoxUsernameTextChanged);
 			this.textBoxUserID.TextChanged += new System.EventHandler(this.TextBoxUserIDTextChanged);
 			this.checkBox1.CheckStateChanged += new System.EventHandler(this.KeepLauncherOpenChecked);
@@ -190,6 +189,8 @@ namespace ProjectXenonLauncher
 			GlobalVars.PantsID = settings.Pants;
 			GlobalVars.TshirtID = settings.Tshirt;
 			GlobalVars.FaceID = settings.Face;
+			GlobalVars.CheckForUpdates = settings.CheckForUpdates;
+			checkBox2.Checked = settings.CheckForUpdates;
 
             // code modified from the DiscordRPC.NET thingamagig github because im too lazy to learn another API
 
@@ -825,6 +826,13 @@ namespace ProjectXenonLauncher
 				FileName = "http://discord.gg/WuBjc6dhcS", 
 				UseShellExecute = true
 			});
+        }
+
+        private void checkBox2_CheckedChanged(object sender, EventArgs e) {
+            var settings = new Properties.Settings();
+
+            settings.CheckForUpdates = checkBox2.Checked;
+            settings.Save();
         }
     }
 }
