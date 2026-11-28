@@ -1,5 +1,5 @@
 # XeO₂ (Xenon Dioxide) old ROBLOX launcher
-XeO₂ Launcher source, released under the GNU GPL. Official builds only come from http://projxe.xyz/launcher.php/ and the Release tags of this repository.
+XeO₂ Launcher source, released under the GNU GPL. Official builds only come from the Release tags of this repository and the updater.
 
 # Build instructions
 1) Git clone this repository or download as a zip.
@@ -7,12 +7,3 @@ XeO₂ Launcher source, released under the GNU GPL. Official builds only come fr
 3) In the meantime, download the latest release of the launcher for certain files (which have been omitted for upload/download conveniency)
 4) Once installed, open the project .sln file in Visual Studio. Place the folders from the Release into your source bin/Release
 5) You should now be able to compile under the Release profile.
-
-# Credits
-- redknight978/drubsnoot ~ originally making the launcher
-- sharklebanan ~ maintaining and adding avatar features + all the clients.
-- Yokoban ~ making 90% of the custom avatar items
-- The rest of the Xenon community ~ making awesome games, splash texts, and ads. Join them in their hosted Xenon servers at https://discord.gg/as5HCQVzn2
-
-## (cry about it)
-- Strategist ~ leaking an old build of the launcher, then the launcher completely changing so there are ***ZERO*** similarities apart from UI and then the launcher going open source in this very repo so it's the most public it can be

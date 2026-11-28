@@ -75,21 +75,18 @@
             this.tabPage4 = new System.Windows.Forms.TabPage();
             this.tabControl3 = new System.Windows.Forms.TabControl();
             this.tabPage11 = new System.Windows.Forms.TabPage();
+            this.button10 = new System.Windows.Forms.Button();
+            this.Yesbe = new System.Windows.Forms.PictureBox();
             this.label16 = new System.Windows.Forms.Label();
             this.label32 = new System.Windows.Forms.Label();
-            this.pictureBox15 = new System.Windows.Forms.PictureBox();
             this.label22 = new System.Windows.Forms.Label();
             this.label21 = new System.Windows.Forms.Label();
             this.label9 = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
             this.label18 = new System.Windows.Forms.Label();
             this.pictureBox6 = new System.Windows.Forms.PictureBox();
-            this.label15 = new System.Windows.Forms.Label();
             this.label14 = new System.Windows.Forms.Label();
             this.label13 = new System.Windows.Forms.Label();
-            this.pictureBox4 = new System.Windows.Forms.PictureBox();
-            this.pictureBox3 = new System.Windows.Forms.PictureBox();
-            this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.label8 = new System.Windows.Forms.Label();
             this.tabPage12 = new System.Windows.Forms.TabPage();
             this.label19 = new System.Windows.Forms.Label();
@@ -137,11 +134,8 @@
             this.tabPage4.SuspendLayout();
             this.tabControl3.SuspendLayout();
             this.tabPage11.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox15)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.Yesbe)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.tabPage12.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox14)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox13)).BeginInit();
@@ -568,24 +562,34 @@
             // tabPage11
             // 
             resources.ApplyResources(this.tabPage11, "tabPage11");
+            this.tabPage11.Controls.Add(this.button10);
+            this.tabPage11.Controls.Add(this.Yesbe);
             this.tabPage11.Controls.Add(this.label16);
             this.tabPage11.Controls.Add(this.label32);
-            this.tabPage11.Controls.Add(this.pictureBox15);
             this.tabPage11.Controls.Add(this.label22);
             this.tabPage11.Controls.Add(this.label21);
             this.tabPage11.Controls.Add(this.label9);
             this.tabPage11.Controls.Add(this.label7);
             this.tabPage11.Controls.Add(this.label18);
             this.tabPage11.Controls.Add(this.pictureBox6);
-            this.tabPage11.Controls.Add(this.label15);
             this.tabPage11.Controls.Add(this.label14);
             this.tabPage11.Controls.Add(this.label13);
-            this.tabPage11.Controls.Add(this.pictureBox4);
-            this.tabPage11.Controls.Add(this.pictureBox3);
-            this.tabPage11.Controls.Add(this.pictureBox2);
             this.tabPage11.Controls.Add(this.label8);
             this.tabPage11.Name = "tabPage11";
             this.tabPage11.UseVisualStyleBackColor = true;
+            // 
+            // button10
+            // 
+            resources.ApplyResources(this.button10, "button10");
+            this.button10.Name = "button10";
+            this.button10.UseVisualStyleBackColor = true;
+            this.button10.Click += new System.EventHandler(this.button10_Click);
+            // 
+            // Yesbe
+            // 
+            resources.ApplyResources(this.Yesbe, "Yesbe");
+            this.Yesbe.Name = "Yesbe";
+            this.Yesbe.TabStop = false;
             // 
             // label16
             // 
@@ -596,12 +600,6 @@
             // 
             resources.ApplyResources(this.label32, "label32");
             this.label32.Name = "label32";
-            // 
-            // pictureBox15
-            // 
-            resources.ApplyResources(this.pictureBox15, "pictureBox15");
-            this.pictureBox15.Name = "pictureBox15";
-            this.pictureBox15.TabStop = false;
             // 
             // label22
             // 
@@ -634,11 +632,6 @@
             this.pictureBox6.Name = "pictureBox6";
             this.pictureBox6.TabStop = false;
             // 
-            // label15
-            // 
-            resources.ApplyResources(this.label15, "label15");
-            this.label15.Name = "label15";
-            // 
             // label14
             // 
             resources.ApplyResources(this.label14, "label14");
@@ -648,25 +641,6 @@
             // 
             resources.ApplyResources(this.label13, "label13");
             this.label13.Name = "label13";
-            // 
-            // pictureBox4
-            // 
-            resources.ApplyResources(this.pictureBox4, "pictureBox4");
-            this.pictureBox4.Name = "pictureBox4";
-            this.pictureBox4.TabStop = false;
-            this.pictureBox4.Click += new System.EventHandler(this.pictureBox4_Click);
-            // 
-            // pictureBox3
-            // 
-            resources.ApplyResources(this.pictureBox3, "pictureBox3");
-            this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.TabStop = false;
-            // 
-            // pictureBox2
-            // 
-            resources.ApplyResources(this.pictureBox2, "pictureBox2");
-            this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.TabStop = false;
             // 
             // label8
             // 
@@ -842,7 +816,7 @@
             this.Controls.Add(this.labelUnderLogo);
             this.Controls.Add(this.pictureBoxAd);
             this.Controls.Add(this.pictureBox1);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "MainForm";
@@ -873,11 +847,8 @@
             this.tabPage4.ResumeLayout(false);
             this.tabControl3.ResumeLayout(false);
             this.tabPage11.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox15)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.Yesbe)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             this.tabPage12.ResumeLayout(false);
             this.tabPage12.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox14)).EndInit();
@@ -933,12 +904,8 @@
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.Label label18;
         private System.Windows.Forms.PictureBox pictureBox6;
-        private System.Windows.Forms.Label label15;
         private System.Windows.Forms.Label label14;
         private System.Windows.Forms.Label label13;
-        private System.Windows.Forms.PictureBox pictureBox4;
-        private System.Windows.Forms.PictureBox pictureBox3;
-        private System.Windows.Forms.PictureBox pictureBox2;
         private System.Windows.Forms.Label label8;
         private System.Windows.Forms.TabPage tabPage12;
         private System.Windows.Forms.Label label20;
@@ -967,7 +934,6 @@
         private System.Windows.Forms.Label label31;
         private System.Windows.Forms.PictureBox pictureBox14;
         private System.Windows.Forms.Label label32;
-        private System.Windows.Forms.PictureBox pictureBox15;
         private System.Windows.Forms.Label label10;
         private System.Windows.Forms.ComboBox comboBox2;
         private System.Windows.Forms.TabPage tabPage6;
@@ -985,5 +951,7 @@
         private System.Windows.Forms.PictureBox pictureBox19;
         private System.Windows.Forms.ListBox listBox8;
         private System.Windows.Forms.Label label19;
+        private System.Windows.Forms.PictureBox Yesbe;
+        private System.Windows.Forms.Button button10;
     }
 }

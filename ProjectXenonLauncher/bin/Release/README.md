@@ -1,1 +1,1 @@
-# Ditto, read Readme from the Release folder.
+# Ditto, read Readme from the bin folder.

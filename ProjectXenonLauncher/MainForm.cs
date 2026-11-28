@@ -18,6 +18,9 @@ using System.Runtime.InteropServices.ComTypes;
 using System.Threading.Tasks;
 using System.Media;
 
+// I deeply apologise for the comments I wrote when I was thirteen years of age.
+// - sharklebanan
+
 namespace ProjectXenonLauncher
 {
 	public partial class MainForm : Form
@@ -47,7 +50,6 @@ namespace ProjectXenonLauncher
 	"linux roblox when",
 	"still waiting for 2040 revival",
 	"remember to stay hydrated",
-	"my humor is old - sharkle on a discord server about early 2010s roblox",
 	"i like trains",
 	"public static void main(string[] args)",
 	"made with c#",
@@ -76,8 +78,6 @@ namespace ProjectXenonLauncher
 			"удалю сервер если не получим 100 членов",
 			"ксоект пренон",
 			"да ты чо... БЛЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯ ой, мама пришла",
-			"stdout -- Сегодня в 18:30: ты делаеш Ксенон",
-			"№54ый элемент периодической таблици"
 		};
 		private static readonly string[] DynamicMessagesES = new string[]
 		{
@@ -431,25 +431,12 @@ namespace ProjectXenonLauncher
 
             string args = "-script " + quote + "dofile('" + luafile + "'); _G.CSConnect(" + GlobalVars.UserID + ",'" + GlobalVars.IP + "'," + GlobalVars.RobloxPort + ",'" + GlobalVars.PlayerName + "'," + "'" + GlobalVars.Hat1ID + "','" + GlobalVars.Hat2ID + "','" + GlobalVars.Hat3ID + "'," + bc.HeadID.ToString() + "," + bc.TorsoID.ToString() + "," + bc.LeftArmID.ToString() + "," + bc.RightArmID.ToString() + "," + bc.LeftLegID.ToString() + "," + bc.RightLegID.ToString() + ",'" + GlobalVars.ShirtID + "','" + GlobalVars.PantsID + "','" + GlobalVars.TshirtID + "','" + GlobalVars.FaceID + endstring + quote;
 			
-
-			// depressed shirt implementing sharklebanan here: i havent updated this comment in a few months sorry
-
-            // RobloxApp.exe -script "dofile(CSMPFunctions.lua); _G.CSConnect(0,'127.0.0.1',53640,'xenon',0,0,0,[bodycolors]);"
-            // how elaborate, Redknight...
-
-            // lua def for reference
-            // function CSConnect(UserID,ServerIP,ServerPort,PlayerName,Hat1ID,Hat2ID,Hat3ID,HeadColorID,TorsoColorID,LeftArmColorID,RightArmColorID,LeftLegColorID,RightLegColorID,Ticket)
-
             System.Diagnostics.Process.Start(rbxexe, args);
 			if (GlobalVars.CloseOnLaunch == true)
 			{
 				this.Close();
 			}
 		}
-
-
-
-
 
 
 		void Button2Click(object sender, EventArgs e)
@@ -832,6 +819,14 @@ namespace ProjectXenonLauncher
             var sets = new ProjectXenonLauncher.Properties.Settings();
             sets.Face = currim;
             sets.Save();
+        }
+
+        private void button10_Click(object sender, EventArgs e)
+        {
+			Process.Start(new ProcessStartInfo { 
+				FileName = "http://discord.gg/WuBjc6dhcS", 
+				UseShellExecute = true
+			});
         }
     }
 }
