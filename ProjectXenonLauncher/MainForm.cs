@@ -35,17 +35,13 @@ namespace ProjectXenonLauncher
 	"take deep breaths",
 	"whats that? you're gonna buy doritos instead?",
 	"cry about it",
-	"mom I'm on Xenon!",
+	"look mom I'm on Xenon!",
 	"Xerox it",
 	"stdout -- Today at 6:50 PM: you make the Xenon",
-	"bytecode exploit free!",
 	"remember to claim your free 10 tix and 60 yuan",
 	"you wouldn't steal a roblox 2016 source code leak",
 	"open sauce",
 	"awesome sauce",
-	"TEH EPIK DUCK IS COMING!!!",
-	"this splash text changed twice and you will never see it again >:)",
-	"also check out sonic unleashed recompiled!",
 	"don't crack your photoshop, kids!",
 	"linux roblox when",
 	"still waiting for 2040 revival",
@@ -54,31 +50,32 @@ namespace ProjectXenonLauncher
 	"public static void main(string[] args)",
 	"made with c#",
 	"made in china",
-	"getting banned by donald trump",
-	"USAID cut our funding",
+	"you feel it",
 	"while True do print('hello world') end;",
 	"intel inside",
 	"RTX on",
-	"powered by the Source Engine",
-	"better than a cybertruck!",
+	"DLSS5 enabled",
 	"gex",
 	"only stupid drama here",
 	"also check out inserttexthereblox!",
 	"psst, hey kid... here... take some xenon",
 	"fuck cryptos. ill only invest in future. xenon tix",
 	"i hope you have a nightmare and shit the bed",
-	"FLINT AND STEEEL",
 	"project xenon before gta 6 real?!",
-	"racing gta 6 to release since 2025",
 	"54th on the periodic table!",
-	"definetly approved by roblox"
+	"new drama today!",
+    "yes-hello.com vs nohello.net",
+	"can i have invite keg",
+	"NEED xenon dioxide apk",
+	"w opsecs"
 };
 		private static readonly string[] DynamicMessagesRU = new string[]
 		{
 			"удалю сервер если не получим 100 членов",
 			"ксоект пренон",
-			"да ты чо... БЛЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯ ой, мама пришла",
-		};
+			"да ты чо... БЛЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯ",
+            "ой, мама пришла"
+        };
 		private static readonly string[] DynamicMessagesES = new string[]
 		{
             "Borraremos el server si no llegamos a los 100 miembros",
@@ -220,7 +217,7 @@ namespace ProjectXenonLauncher
 			// Set the rich presence
 			client.SetPresence(new RichPresence()
 			{
-				Details = "XeO2 Release 1.0",
+				Details = "XeO2 Release 1.1",
 				State = "In the launcher",
 				Assets = new Assets()
 				{
@@ -360,6 +357,7 @@ namespace ProjectXenonLauncher
                 this.listBox5.Items.Clear();
 				this.listBox6.Items.Clear();
                 this.listBox7.Items.Clear();
+                this.listBox8.Items.Clear();
             }
         }
 
